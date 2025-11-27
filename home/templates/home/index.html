@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block content %}
+<div class="content">
+    <h1>{{ title }}</h1>
+    <p>{{ message }}</p>
+    <p>This website is built with Django, a high-level Python web framework that encourages rapid development and clean, pragmatic design.</p>
+    
+    <h2 style="color: #764ba2; margin-top: 2rem; margin-bottom: 1rem;">Features</h2>
+    <ul style="list-style: none; padding-left: 0;">
+        <li style="padding: 0.5rem 0; font-size: 1.1rem;">✨ Modern and responsive design</li>
+        <li style="padding: 0.5rem 0; font-size: 1.1rem;">🚀 Fast and secure</li>
+        <li style="padding: 0.5rem 0; font-size: 1.1rem;">📱 Mobile-friendly interface</li>
+        <li style="padding: 0.5rem 0; font-size: 1.1rem;">🎨 Beautiful gradient backgrounds</li>
+    </ul>
+    
+    <a href="{% url 'about' %}" class="btn">Learn More</a>
+</div>
+{% endblock %}
+

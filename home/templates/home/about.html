@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block content %}
+<div class="content">
+    <h1>{{ title }}</h1>
+    <p>{{ message }}</p>
+    
+    <h2 style="color: #764ba2; margin-top: 2rem; margin-bottom: 1rem;">About Django</h2>
+    <p>Django is a high-level Python web framework that enables rapid development of secure and maintainable websites. Built by experienced developers, Django takes care of much of the hassle of web development, so you can focus on writing your app without needing to reinvent the wheel.</p>
+    
+    <h2 style="color: #764ba2; margin-top: 2rem; margin-bottom: 1rem;">Why Django?</h2>
+    <ul style="list-style: none; padding-left: 0;">
+        <li style="padding: 0.5rem 0; font-size: 1.1rem;">🔒 Security built-in</li>
+        <li style="padding: 0.5rem 0; font-size: 1.1rem;">⚡ Excellent performance</li>
+        <li style="padding: 0.5rem 0; font-size: 1.1rem;">📚 Comprehensive documentation</li>
+        <li style="padding: 0.5rem 0; font-size: 1.1rem;">👥 Large and active community</li>
+        <li style="padding: 0.5rem 0; font-size: 1.1rem;">🛠️ Powerful admin interface</li>
+    </ul>
+    
+    <a href="{% url 'home' %}" class="btn">Back to Home</a>
+</div>
+{% endblock %}
+
